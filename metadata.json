@@ -1,0 +1,6 @@
+{
+  "name": "Mikasa AI",
+  "description": "Friendly, anime-inspired personal AI assistant supporting Hindi, English, and Hinglish conversations, Gemini API integration, smart suggestions, local session memory, and future-ready voice and command architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
